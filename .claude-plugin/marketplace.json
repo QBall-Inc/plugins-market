@@ -100,7 +100,7 @@
         "repo": "QBall-Inc/meetings-crm-sync"
       },
       "description": "Checks that client meetings recorded by an AI notetaker landed correctly in the CRM, that the record holds what compliance needs, and routes red flags to a person. Reads and reports; writes only approved copies.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Ashay Kubal",
         "url": "https://github.com/ashaykubal"
