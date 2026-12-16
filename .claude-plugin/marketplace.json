@@ -92,6 +92,37 @@
         "code-intelligence"
       ],
       "category": "productivity"
+    },
+    {
+      "name": "meetings-crm-sync",
+      "source": {
+        "source": "github",
+        "repo": "QBall-Inc/meetings-crm-sync"
+      },
+      "description": "Checks that client meetings recorded by an AI notetaker landed correctly in the CRM, that the record holds what compliance needs, and routes red flags to a person. Reads and reports; writes only approved copies.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ashay Kubal",
+        "url": "https://github.com/ashaykubal"
+      },
+      "homepage": "https://github.com/QBall-Inc",
+      "repository": "https://github.com/QBall-Inc/meetings-crm-sync",
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "claude-code-plugin",
+        "financial-advisors",
+        "wealth-management",
+        "crm",
+        "meeting-notes",
+        "notetaker",
+        "compliance",
+        "recordkeeping",
+        "wealthbox",
+        "salesforce",
+        "redtail"
+      ],
+      "category": "productivity"
     }
   ]
 }
